@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TutorConnect - Find the Perfect Tutor</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+    <!-- Special Offer Banner -->
+    <div class="offer-banner">
+        <div class="container">
+            <p><i class="fas fa-bolt"></i> Limited Time Offer: Get 20% off your first month! <a href="#pricing" class="wavy-underline">Claim Now</a></p>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2>Tutor<span>Connect</span></h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#subjects">Subjects</a></li>
+                    <li><a href="#tutors">Tutors</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact" class="btn-primary">Contact Us</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-in gradient-text">Find Your Perfect <span>Tutor</span> Today</h1>
+                <p class="hero-subtitle animate-fade-in delay-1">Connect with top-rated tutors for personalized learning experiences</p>
+                <div class="search-box animate-fade-in delay-2">
+                    <div class="search-input">
+                        <input type="text" placeholder="What subject do you need help with?">
+                        <button class="btn-search"><i class="fas fa-search"></i></button>
+                    </div>
+                    <div class="location-input">
+                        <input type="text" placeholder="Your location">
+                        <button class="btn-location"><i class="fas fa-map-marker-alt"></i></button>
+                    </div>
+                    <button class="btn-find-tutor ripple">Find Tutors</button>
+                </div>
+                <div class="stats">
+                    <div class="stat-item">
+                        <h3>50,000+</h3>
+                        <p>Happy Students</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>10,000+</h3>
+                        <p>Expert Tutors</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>98%</h3>
+                        <p>Success Rate</p>
+                    </div>
+                </div>
+                <div class="trust-indicators">
+                    <div class="indicator">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Verified Tutors</span>
+                    </div>
+                    <div class="indicator">
+                        <i class="fas fa-money-check-alt"></i>
+                        <span>Money Back Guarantee</span>
+                    </div>
+                    <div class="indicator">
+                        <i class="fas fa-headset"></i>
+                        <span>24/7 Support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subjects Section -->
+    <section id="subjects" class="subjects">
+        <div class="container">
+            <h2 class="section-title">Popular Subjects</h2>
+            <div class="subjects-grid">
+                <div class="subject-card">
+                    <div class="icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Mathematics</h3>
+                    <p>Algebra, Calculus, Geometry</p>
+                </div>
+                <div class="subject-card">
+                    <div class="icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Science</h3>
+                    <p>Physics, Chemistry, Biology</p>
+                </div>
+                <div class="subject-card">
+                    <div class="icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Computer Science</h3>
+                    <p>Programming, Web Development</p>
+                </div>
+                <div class="subject-card">
+                    <div class="icon">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3>Languages</h3>
+                    <p>English, Spanish, French</p>
+                </div>
+                <div class="subject-card">
+                    <div class="icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Music</h3>
+                    <p>Piano, Guitar, Violin</p>
+                </div>
+                <div class="subject-card">
+                    <div class="icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Art</h3>
+                    <p>Drawing, Painting, Sculpture</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Tutors Section -->
+    <section id="tutors" class="featured-tutors">
+        <div class="container">
+            <h2 class="section-title">Featured Tutors</h2>
+            <div class="tutors-grid">
+                <div class="tutor-card">
+                    <div class="tutor-image">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Tutor Profile">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                        </div>
+                    </div>
+                    <div class="tutor-info">
+                        <h3>John Smith</h3>
+                        <p>Mathematics Expert</p>
+                        <div class="tutor-stats">
+                            <span><i class="fas fa-graduation-cap"></i> 5 Years Experience</span>
+                            <span><i class="fas fa-user-friends"></i> 120 Students</span>
+                        </div>
+                        <div class="price">₹500/hour</div>
+                    </div>
+                </div>
+                <div class="tutor-card">
+                    <div class="tutor-image">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Tutor Profile">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                        </div>
+                    </div>
+                    <div class="tutor-info">
+                        <h3>Emily Johnson</h3>
+                        <p>Science Specialist</p>
+                        <div class="tutor-stats">
+                            <span><i class="fas fa-graduation-cap"></i> 7 Years Experience</span>
+                            <span><i class="fas fa-user-friends"></i> 200 Students</span>
+                        </div>
+                        <div class="price">₹600/hour</div>
+                    </div>
+                </div>
+                <div class="tutor-card">
+                    <div class="tutor-image">
+                        <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Tutor Profile">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.7</span>
+                        </div>
+                    </div>
+                    <div class="tutor-info">
+                        <h3>Michael Brown</h3>
+                        <p>Computer Science</p>
+                        <div class="tutor-stats">
+                            <span><i class="fas fa-graduation-cap"></i> 6 Years Experience</span>
+                            <span><i class="fas fa-user-friends"></i> 150 Students</span>
+                        </div>
+                        <div class="price">₹700/hour</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Search for Tutors</h3>
+                    <p>Find tutors based on subject, location, and ratings</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Contact & Schedule</h3>
+                    <p>Connect with your chosen tutor and schedule lessons</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Learn & Succeed</h3>
+                    <p>Attend lessons and achieve your academic goals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Student Success Stories</h2>
+            <div class="testimonial-container">
+                <div class="testimonial-slider">
+                    <div class="testimonial active">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <p>"TutorConnect helped me improve my math grades from C to A in just 2 months. My tutor was patient and knowledgeable!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Student">
+                                <div>
+                                    <h4>Sarah Williams</h4>
+                                    <p>Grade 10 Student</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <p>"I found the perfect programming tutor who helped me land my dream job. The personalized approach made all the difference."</p>
+                            <div class="testimonial-author">
+                                <img src="https://randomuser.me/api/portraits/men/33.jpg" alt="Student">
+                                <div>
+                                    <h4>David Chen</h4>
+                                    <p>Software Developer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <p>"The flexibility of online tutoring sessions fit perfectly with my busy schedule. Highly recommend TutorConnect!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://randomuser.me/api/portraits/women/26.jpg" alt="Student">
+                                <div>
+                                    <h4>Priya Sharma</h4>
+                                    <p>Medical Student</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="testimonial-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Affordable Pricing Plans</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Basic</h3>
+                    <div class="price">₹400<span>/hour</span></div>
+                    <ul>
+                        <li>One-on-one tutoring</li>
+                        <li>Flexible scheduling</li>
+                        <li>Progress tracking</li>
+                    </ul>
+                    <button class="btn-primary">Get Started</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular">Most Popular</div>
+                    <h3>Premium</h3>
+                    <div class="price">₹600<span>/hour</span></div>
+                    <ul>
+                        <li>All Basic features</li>
+                        <li>Unlimited sessions</li>
+                        <li>Priority support</li>
+                        <li>Study materials</li>
+                    </ul>
+                    <button class="btn-primary">Get Started</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">₹800<span>/hour</span></div>
+                    <ul>
+                        <li>All Premium features</li>
+                        <li>Group sessions</li>
+                        <li>Custom curriculum</li>
+                        <li>Dedicated manager</li>
+                    </ul>
+                    <button class="btn-primary">Get Started</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>123 Education Street, Learning City</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+91 98765 43210</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>info@tutorconnect.com</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Tutor<span>Connect</span></h3>
+                    <p>Connecting students with the best tutors for personalized learning experiences.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#subjects">Subjects</a></li>
+                        <li><a href="#tutors">Tutors</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Subjects</h4>
+                    <ul>
+                        <li><a href="#">Mathematics</a></li>
+                        <li><a href="#">Science</a></li>
+                        <li><a href="#">Languages</a></li>
+                        <li><a href="#">Computer Science</a></li>
+                        <li><a href="#">Music</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TutorConnect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

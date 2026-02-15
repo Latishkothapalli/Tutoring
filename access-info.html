@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TutorConnect - Access Instructions</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4edf9 100%);
+        }
+        
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        h1 {
+            color: #4361ee;
+            margin-bottom: 20px;
+        }
+        
+        .instructions {
+            text-align: left;
+            margin: 30px 0;
+        }
+        
+        .instructions h2 {
+            color: #3f37c9;
+            border-bottom: 2px solid #4cc9f0;
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+        
+        .instructions ol {
+            padding-left: 20px;
+        }
+        
+        .instructions li {
+            margin-bottom: 15px;
+        }
+        
+        .note {
+            background: #fff8e6;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #4361ee;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 500;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            background: #3f37c9;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(67, 97, 238, 0.4);
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Accessing TutorConnect</h1>
+        <p>Welcome to TutorConnect! This page explains how to access the tutoring platform.</p>
+        
+        <div class="note">
+            <strong>Note:</strong> This page is for reference only. The actual TutorConnect website is deployed separately.
+        </div>
+        
+        <div class="instructions">
+            <h2>How Others Can Access the Site</h2>
+            <ol>
+                <li><strong>Deployment Required:</strong> The TutorConnect website needs to be deployed to a public hosting service like Heroku, Vercel, or Netlify.</li>
+                
+                <li><strong>Public URL:</strong> Once deployed, the site will have a public URL that anyone can access from anywhere in the world.</li>
+                
+                <li><strong>Share the Link:</strong> Simply share the deployment URL with others and they'll be able to access the full TutorConnect experience.</li>
+                
+                <li><strong>No Local Server Needed:</strong> Visitors won't need to run any local server - the site will be hosted on a public server.</li>
+            </ol>
+            
+            <h2>Deployment Options</h2>
+            <p>The project includes configurations for easy deployment to popular platforms:</p>
+            <ul>
+                <li><strong>Vercel:</strong> Great for static sites and Node.js applications</li>
+                <li><strong>Netlify:</strong> Excellent for static site hosting</li>
+                <li><strong>Heroku:</strong> Good for Node.js applications</li>
+            </ul>
+        </div>
+        
+        <p>For deployment instructions, please refer to the DEPLOYMENT.md file in the project directory.</p>
+        
+        <a href="#" class="cta-button" onclick="window.open('https://github.com', '_blank'); return false;">View Project Repository</a>
+    </div>
+</body>
+</html>

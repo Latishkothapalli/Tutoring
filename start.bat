@@ -1,0 +1,3 @@
+@echo off
+echo Starting TutorConnect server...
+npm start
